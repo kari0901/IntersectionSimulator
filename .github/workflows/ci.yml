@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Pobranie kodu
+        uses: actions/checkout@v6
+
+      - name: Konfiguracja CMake
+        run: cmake -S . -B build
+
+      - name: Kompilacja programu
+        run: cmake --build build
+
+      - name: Uruchomienie programu
+        run: ./build/IntersectionSimulator
