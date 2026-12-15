@@ -11,4 +11,6 @@
 std::string directionToString(Direction direction);
 std::string maneuverToString(Maneuver maneuver);
 
+void printCrossingTime(const Vehicle& vehicle);
+
 #endif //INTERSECTIONSIMULATOR_UTILS_H

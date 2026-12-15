@@ -2,6 +2,7 @@
 // Created by karol on 15.12.2026.
 //
 
+#include <iostream>
 #include "Utils.h"
 
 std::string directionToString(Direction direction) {
@@ -28,4 +29,8 @@ std::string maneuverToString(Maneuver maneuver) {
             return "Prosto";
     }
     return "Nieznany manewr";
+}
+
+void printCrossingTime(const Vehicle &vehicle) {
+    std::cout << vehicle.getCrossingTime() << "s" << std::endl;
 }
