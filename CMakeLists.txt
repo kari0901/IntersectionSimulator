@@ -10,4 +10,6 @@ add_executable(IntersectionSimulator main.cpp
         Utils.cpp
         Utils.h
         VehicleTypes.cpp
-        VehicleTypes.h)
+        VehicleTypes.h
+        Road.cpp
+        Road.h)

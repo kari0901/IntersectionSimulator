@@ -22,6 +22,8 @@ class Vehicle {
 public:
     Vehicle(int time, Direction direction, Maneuver movement);
 
+    virtual ~Vehicle() = default;
+
     virtual int getCrossingTime() const = 0;
 
     int getArrivalTime() const;
