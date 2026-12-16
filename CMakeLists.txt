@@ -12,4 +12,6 @@ add_executable(IntersectionSimulator main.cpp
         VehicleTypes.cpp
         VehicleTypes.h
         Road.cpp
-        Road.h)
+        Road.h
+        TrafficLight.cpp
+        TrafficLight.h)
