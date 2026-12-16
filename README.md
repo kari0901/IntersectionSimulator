@@ -1,6 +1,6 @@
 # Symulator skrzyżowania z sygnalizacją świetlną
 
-Projekt realizowany w języku C++ w ramach przedmiotu PSiO. Celem symulatora jest sprawdzenie, jak sposób sterowania światłami wpływa na długość kolejek i czas oczekiwania pojazdów przy różnym natężeniu ruchu.
+Projekt realizowany w języku C++ w ramach przedmiotu ZPO. Celem symulatora jest sprawdzenie, jak sposób sterowania światłami wpływa na długość kolejek i czas oczekiwania pojazdów przy różnym natężeniu ruchu.
 
 ## Aktualny stan projektu
 
@@ -65,8 +65,6 @@ cd IntersectionSimulator
 cmake -S . -B build
 cmake --build build --config Debug
 ```
-
-Na Linuksie uruchom program poleceniem `./build/IntersectionSimulator`. W systemie Windows użyj w PowerShellu polecenia `.\build\IntersectionSimulator.exe` lub, w przypadku generatora Visual Studio, `.\build\Debug\IntersectionSimulator.exe`.
 
 ## Automatyczna weryfikacja
 
